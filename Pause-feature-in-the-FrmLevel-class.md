@@ -23,53 +23,46 @@ None, but the game state changes to "Paused" or "Unpaused".
     Removes all pause-related UI elements when unpaused.
     Prevents in-game actions like character movement and game state updates when paused.
 
-C# Code:
+## C# code:
 
-    Toggle the pause state: isPaused = !isPaused;
+> > pauseBegin = DateTime.Now;
+> > totalTimePaused += DateTime.Now - pauseBegin;
 
-    Record when pausing starts and stops:
-
-    csharp
-
-pauseBegin = DateTime.Now;
-totalTimePaused += DateTime.Now - pauseBegin;
-
-Add or Remove Pause UI elements:
-
-csharp
+# Add or Remove Pause UI elements:
 
 BlurBackground();
 AddPauseButtons();
 Controls.RemoveByKey("blurOverlay");
 
-Skip game updates if paused:
+# Skip game updates if paused:
 
-csharp
+## c# code:
 
-    if (isPaused) {
-        return;
-    }
+> >     if (isPaused) {
+> >         return;
+> >     }
 
-How to Use:
+# How to Use:
 
 Simply press the "Escape" key to pause or unpause the game.
-Example Use Cases:
+
+## Example Use Cases:
 
     Plan Your Next Move: Pause the game to think about your strategy.
     Take a Breather: Use the pause function to take a short break.
-Advanced Features:
-Background Alteration
 
+# Advanced Features:
+## Background Alteration
 When the game is paused, the background gets a blur effect to focus attention on the pause menu.
-C# Code:
+## C# Code:
 
-csharp
-
-private void BlurBackground() {
-    // ... [Code to blur background]
-}
+> > private void BlurBackground() {
+> >     // ... [Code to blur background]
+> > }
 
 Here, the BlurBackground() method handles applying the blur to the game's background. It could use image processing or graphic overlay techniques to achieve the blur effect.
+***
+
 Button Styling
 
 During a pause, "Exit" and "Restart" buttons appear on the screen with specific styles.
