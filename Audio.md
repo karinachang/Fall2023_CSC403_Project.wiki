@@ -4,7 +4,7 @@ The game features a theme song which is run in the program using a `SoundPlayer`
 
 The theme song was created using FL Studio. It is called `theme.wav` and is stored within `Properties/Resources.resx`
 Song playback begins within `Menu.cs` since this is the first page the user sees on execution.
-This is achieved by creating a `SoundPlayer` instance for the file, retrieved by `Properties.Resources.theme`
+This is achieved by creating a `SoundPlayer` instance for the file which is retrieved using `Properties.Resources.theme`
 Song playback automatically ends when the program is closed in any way.
 
 # SoundPlayer
