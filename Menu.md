@@ -1,3 +1,7 @@
-menu menu menu
+# Intro
 
-[intro to menu](https://github.com/karinachang/Fall2023_CSC403_Project/wiki/Menu#intro)
+On running the solution, the user first begins on the menu. This is the file `Menu.cs`
+
+
+# Start Game
+
