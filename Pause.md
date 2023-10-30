@@ -63,52 +63,45 @@ When the game is paused, the background gets a blur effect to focus attention on
 Here, the BlurBackground() method handles applying the blur to the game's background. It could use image processing or graphic overlay techniques to achieve the blur effect.
 ***
 
-Button Styling
+# Button Styling
 
 During a pause, "Exit" and "Restart" buttons appear on the screen with specific styles.
-C# Code:
 
-csharp
+## C# Code:
 
-private void AddPauseButtons() {
-    // Create Exit button
-    Button btnExit = new Button();
-    btnExit.Name = "btnExit";
-    btnExit.Text = "Exit";
-    // Add custom styling here for Exit button
-    // ...
+> > private void AddPauseButtons() {
+> >     // Create Exit button
+> >     Button btnExit = new Button();
+> >     btnExit.Name = "btnExit";
+> >     btnExit.Text = "Exit";
+> >     // Add custom styling here for Exit button
+> >     // ...
 
-    // Create Restart button
-    Button btnRestart = new Button();
-    btnRestart.Name = "btnRestart";
-    btnRestart.Text = "Restart";
-    // Add custom styling here for Restart button
-    // ...
+> >     // Create Restart button
+> >     Button btnRestart = new Button();
+> >     btnRestart.Name = "btnRestart";
+> >     btnRestart.Text = "Restart";
+> >     // Add custom styling here for Restart button
+> >     // ...
 
-    // Add buttons to form controls
-    this.Controls.Add(btnExit);
-    this.Controls.Add(btnRestart);
-}
+> >     // Add buttons to form controls
+> >     this.Controls.Add(btnExit);
+> >     this.Controls.Add(btnRestart);
+> > }
 
 In the AddPauseButtons() method, two buttons ("Exit" and "Restart") are created. Custom styling can be applied to each button by altering their properties, such as BackColor, ForeColor, Font, etc., after their creation but before they're added to this.Controls.
-Color Changes
+
+# Color Changes
 
 The background color and button colors could change when pausing. This would also be managed in the BlurBackground() and AddPauseButtons() methods.
-C# Code Example for Changing Color:
 
-csharp
+## C# Code:
 
-// In BlurBackground()
-this.BackColor = Color.FromArgb(128, 0, 0, 0); // Semi-transparent dark color
+> > // In BlurBackground()
+> > this.BackColor = Color.FromArgb(128, 0, 0, 0); // Semi-transparent dark color
 
-// In AddPauseButtons()
-btnExit.BackColor = Color.Red;
-btnRestart.BackColor = Color.Green;
+> > // In AddPauseButtons()
+> > btnExit.BackColor = Color.Red;
+> > btnRestart.BackColor = Color.Green;
 
 Here, the background gets a semi-transparent dark color when the game is paused. The "Exit" button turns red, and the "Restart" button turns green.
-
-Future Improvements:
-
-    Add a countdown when resuming from pause.
-    Display the total time paused on the UI.
-    More customizable styles and themes for the pause menu.
