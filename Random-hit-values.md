@@ -37,3 +37,7 @@ Player damage:
 
 Enemy damage:
 `enemy.OnAttack(enemyHitAmount())`
+
+# Future Improvements
+1. Certain enemies deal higher or lower amounts of damage depending on their class/level.
+1. Player deals higher damage when holding a weapon.
