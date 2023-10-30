@@ -9,6 +9,8 @@ The images are named `enemy_kitkat.fw.png`, `enemy_reeses.fw.png`, and `enemy_he
 <image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/enemy_hersheys.png' width="200">
 
 
+***
+
 After an enemy is engaged in battle, their image is set to `enemy_dead.png`.
 
 <image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/enemy_dead.png' width="200">
