@@ -1,12 +1,12 @@
-Overview
+# Overview
 Resets the player's health.
 
-Purpose
+# Purpose
 After defeating an enemy, take the player's current health and determine how much was lost during the battle. Restore that amount to the player's health.
 
-C# Code
-`           
+# C# Code
+```       
 int currentHealth = player.Health;
 int healthToAdd = 20 - currentHealth;
 player.AlterHealth(healthToAdd);
-`
+```
