@@ -7,7 +7,7 @@ enemyHitAmount will return an integer value of -3, -4, or -5.
 
 # C# Code
 The following code is for the player's hit amount.
-`        private int playerHitAmount()
+```        private int playerHitAmount()
         {
             Random rand = new Random();
             uint hit = (uint)rand.Next(0,3);
@@ -28,7 +28,7 @@ The following code is for the player's hit amount.
             {
                 return 0;
             }
-        }`
+        }```
 
 # When to use
 The playerHitAmount function is called when the user attacks an enemy. If the enemy's health is greater than 0 after the player's attack, then enemyHitAmount is called for their attack.
