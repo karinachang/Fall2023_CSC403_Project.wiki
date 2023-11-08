@@ -1,6 +1,6 @@
 # Playback
 
-The game features four songs, one for the menu and each level. All song files are `.wav` files stored in `Resources.resx` as well as in the `data` folder. Audio is played using the `SoundPlayer` Class from the imported `System.Media` Namespace. Files are loaded into the `SoundPlayer` object by calling `Properties.Resources.filename`. The `PlayLooping()` method is utilized to begin song playback.
+The game features four songs, one for the menu and each level. All song files are `.wav` files stored in `Resources.resx` as well as in the `data` folder. Audio is played using the `SoundPlayer` Class from the imported `System.Media` Namespace. Files are loaded into the `SoundPlayer` object by calling `Properties.Resources.filename`. The `PlayLooping()` method is utilized to begin song playback. Songs are ended by playing another song.
 
 # Menu
 
