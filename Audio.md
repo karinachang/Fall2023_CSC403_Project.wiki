@@ -1,13 +1,19 @@
-The game features a theme song which is run in the program using a `SoundPlayer` object.
+# Playback
 
-# Theme
+The game features four songs, one for the menu and each level. All song files are `.wav` files stored in `Resources.resx` as well as in the `data` folder. Audio is played using the `SoundPlayer` Class from the imported `System.Media` Namespace. Files are loaded into the `SoundPlayer` object by calling `Properties.Resources.filename`. The `PlayLooping()` method is utilized to begin song playback while the `Stop()` method is used to end song playback.
 
-The theme song was created using FL Studio. It is called `theme.wav` and is stored within `Properties/Resources.resx`
-Song playback begins within [`Menu.cs`](https://github.com/karinachang/Fall2023_CSC403_Project/wiki/Menu) since this is the first page the user sees on execution.
-This is achieved by creating a `SoundPlayer` instance for the file which is retrieved using `Properties.Resources.theme`
-Song playback automatically ends when the program is closed in any way.
+# Menu
 
-# SoundPlayer
+Level File: `Menu.cs` | Audio File: `menu.wav` | Created With: Live Instruments
 
-Audio is played using the `SoundPlayer` Class from the imported `System.Media` Namespace.
-Only the `PlayLooping()` method is utilized within the solution.
+# Level 01 - Reese's Roost
+
+Level File: `FrmLevel.cs` | Audio File: `slowdramatic.wav` | Created With: FL Studio
+
+# Level 02 - Kit Cat Cove
+
+Level File: `FrmLevel2.cs` | Audio File: `wahwahwah.wav` | Created With: FL Studio
+
+# Level 03 - Hershey's Hideaway
+
+Level File: `FrmLevel3.cs` | Audio File: `boss.wav` | Created With: Live Instruments
