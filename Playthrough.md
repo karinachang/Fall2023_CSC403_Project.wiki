@@ -1,6 +1,6 @@
 # Structure
 
-The application begins on a menu. Starting the game shows a game backstory that brings the player to the game levels. The game features three levels that are each preceded by a cutscene that shows the level title and an image. Each level also has its own song. The final boss also has a dialogue cut scene before battling. Each of these states is contained in a separate C# file listed in order of execution below. To transition from one file to the next requires the same general steps.
+The application begins on a menu. Starting the game shows a game backstory that brings the player to the game levels. The game features three levels that are each preceded by a cutscene that shows the level title and an image. Each level gets progressively more difficult, and player health is fully restored at the start of each level. Each level also has its own song. The final boss also has a dialogue cut scene before battling. Each of these states is contained in a separate C# file listed in order of execution below. To transition from one file to the next requires the same general steps.
 1. The user performs some action.
 2. The current C# file is hidden with `this.Hide()`.
 3. An instance of the next file is created and run with `instance.ShowDialog()`.
