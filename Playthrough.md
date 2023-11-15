@@ -23,7 +23,7 @@ This is a cut scene for Level 1 - Reese's Roost. This title is displayed as well
 
 # FrmLevel.cs
 
-This is Level 1 - Reese's Roost. The level is complete by killing all of the invisible ghost Reese's cups to unlock the door. Once the door is unlocked, the player can collide with the door to enter level 2. `CutScene2.cs` is opened on collision.
+This is Level 1 - Reese's Roost. The win condition is met by killing all of the invisible ghost Reese's cups to open the door. Once the door is unlocked, the player can collide with the door to enter level 2. `CutScene2.cs` is opened on collision.
 
 # CutScene2.cs
 
@@ -31,7 +31,7 @@ This is a cut scene for Level 2 - Kit Cat Cove. This title is displayed as well 
 
 # FrmLevel2.cs
 
-This is Level 2 - Kit Cat Cove. The level is complete by killing a kit cat that has been given the key to the door at random. Once the door is unlocked, the player can collide with the door to enter level 3. `CutScene3.cs` is opened on collision.
+This is Level 2 - Kit Cat Cove. The win condition is met by killing a kit cat that has been given the key to the door at random. The door will open when the key holder is dead. Once the door is unlocked, the player can collide with the door to enter level 3. `CutScene3.cs` is opened on collision.
 
 # CutScene3.cs
 
