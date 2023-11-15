@@ -1,12 +1,12 @@
 The game incorporates a dynamic health bar to visually represent the player's health status. This feature enhances the player's in-game experience by providing immediate visual feedback on their health status. The health bar system is implemented using C# and the .NET Windows Forms framework.
 
-Implementation Details
+## Implementation Details
 
     Location: FrmLevel.cs
     Primary Classes and Controls: PictureBox, Label
     Functionality: Displays and updates the player's health in real time.
 
-Features
+## Features
 
     Health Bar Initialization:
         The health bar system is initialized through the InitializeHealthBar() method.
@@ -28,18 +28,18 @@ Features
         The health bar updates in real time, reflecting changes in the player's health due to in-game events such as battles.
         Health bar updates are triggered following battles and other events affecting the player's health.
 
-Usage
+## Usage
 
     Initialization: Called within the FrmLevel_Load method to set up the health bar upon level load.
     Updating: The UpdateHealthBar() method is called whenever there's a change in the player's health, such as after a battle in the Fight() method.
 
-Design Considerations
+## Design Considerations
 
-    Visibility: The health bar's placement and color scheme are chosen for optimal visibility against various game backgrounds.
-    Flexibility: The system is designed to accommodate changes in the player's maximum health, allowing for scalability in game design.
-    User Experience: The addition of a health bar provides a user-friendly way to keep track of health status, enhancing the overall gameplay experience.
+    ### Visibility: The health bar's placement and color scheme are chosen for optimal visibility against various game backgrounds.
+###     Flexibility: The system is designed to accommodate changes in the player's maximum health, allowing for scalability in game design.
+###     User Experience: The addition of a health bar provides a user-friendly way to keep track of health status, enhancing the overall gameplay experience.
 
-Dependencies
+## Dependencies
 
     System.Drawing: For rendering the health bar and label.
     Player Class: Relies on the Health property of the Player class for current health values.
