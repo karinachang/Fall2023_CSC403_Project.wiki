@@ -23,7 +23,7 @@ This is a cut scene for Level 1 - Reese's Roost. This title is displayed as well
 
 # FrmLevel.cs
 
-This is Level 1 - Reese's Roost. The level is complete by killing a certain ghost Reese's cup to unlock the door. Once the door is unlocked, the player can collide with the door to enter level 2. `CutScene2.cs` is opened on collision.
+This is Level 1 - Reese's Roost. The level is complete by killing all of the invisible ghost Reese's cups to unlock the door. Once the door is unlocked, the player can collide with the door to enter level 2. `CutScene2.cs` is opened on collision.
 
 # CutScene2.cs
 
