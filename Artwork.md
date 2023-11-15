@@ -28,7 +28,7 @@ There are ten variations of the image `enemy_kitkat.fw.png`. Their naming scheme
 <image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/enemy_kitkat8.png' width="200">
 <image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/enemy_kitkat9.png' width="200">
 
-##Hershey's
+## Hershey's
 This image is the final boss named `enemy_hersheys.png`. 
  
 <image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/enemy_hersheys.png' width="200">
