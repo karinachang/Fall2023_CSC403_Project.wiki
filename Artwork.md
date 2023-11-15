@@ -42,5 +42,6 @@ After an enemy is engaged in battle, their image is set to `enemy_dead.png`.
 
 # Walls
 
-All walls use the same image, `wall.jpg`. The walls are made to mimic a pumpkin pail that a child would use to trick-or-treat. 
+Walls on levels one and two are transparent. `wall.jpg` is used in level three to create a maze and provide the feeling of a dungeon.
+
 <image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/wall.jpg'>
