@@ -1,6 +1,8 @@
 The game features a images which are displayed in the program using a `PictureBox` object. Images are manipulated in the designer files of `FrmLevel.cs` and `FrmBattle.cs` and are stored within `Properties/Resources.resx`. All images were created using both Microsoft Paint and Paint 3D.
 
 # Enemies
+An object of class `Enemy` has an image method which sets the image displayed to a chosen background image. This class was replaced per level with classes titled `Kitkat`, `Reeses`, and `BossHersheys`.
+
 ## Reese's
 There are seven variations of the image `enemy_reeses.fw.png`. Their naming scheme is `enemy_reeses#.png` where the `#` is replaced with their respective number. These enemies are haunting level one and are made to seem like they are floating. Each variation of Reese's has a unique companion animal.
 
@@ -12,9 +14,23 @@ There are seven variations of the image `enemy_reeses.fw.png`. Their naming sche
 <image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/enemy_reeses5.png' width="200">
 <image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/enemy_reeses6.png' width="200">
 
-The images are named `enemy_kitkat.fw.png`, `enemy_reeses.fw.png`, and `enemy_hersheys.png`. The names follow the naming scheme from the given code base, where normal enemies have the extension `.fw.png`. An object of class `Enemy` has an image method which sets the image displayed to a chosen background image. 
+## Kitkat
+There are ten variations of the image `enemy_kitkat.fw.png`. Their naming scheme is `enemy_kitkat#.png` where the `#` is replaced with their respective number. These enemies are in various Halloween costumes to fit the game's general theme.
 
 <image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/enemy_kitkat.fw.png' width="200">
+<image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/enemy_kitkat1.png' width="200">
+<image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/enemy_kitkat2.png' width="200">
+<image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/enemy_kitkat3.png' width="200">
+<image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/enemy_kitkat4.png' width="200">
+<image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/enemy_kitkat5.png' width="200">
+<image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/enemy_kitkat6.png' width="200">
+<image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/enemy_kitkat7.png' width="200">
+<image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/enemy_kitkat8.png' width="200">
+<image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/enemy_kitkat9.png' width="200">
+
+##Hershey's
+This image is the final boss named `enemy_hersheys.png`. 
+ 
 <image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/enemy_hersheys.png' width="200">
 
 
