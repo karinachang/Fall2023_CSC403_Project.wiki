@@ -46,6 +46,14 @@ Walls on levels one and two are transparent. `wall.jpg` is used in level three t
 <image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/wall.jpg'>
 
 # Doors
-A door is a passageway between levels that is only open when a clear condition is met. On level one, the closed door is `wall.jpg`. Once the clear condition for the level is met, the door's image then switches to `wall destroyed.png`. 
+A door is a passageway between levels that is only open when a clear condition is met. 
+
+On level one, the closed door is `door.jpg`. Once the clear condition for the level is met, the door's image then switches to `door_open.jpg`.
+
+<image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/door.jpg'>
+<image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/door_open.jpg'>
+
+On level two, the closed door is `wall.jpg`. In this case, the image is used as a pile of rocks rather than as a wall. Once the clear condition for the level is met, the door's image then switches to `wall destroyed.png`. 
+
 <image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/wall.jpg'>
 <image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/wall destroyed.png'>
