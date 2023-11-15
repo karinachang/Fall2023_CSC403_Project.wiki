@@ -18,6 +18,6 @@ Start Playback: `CutScene2.cs` | End Playback: `FrmLevel2.cs` | Audio File: `wah
 
 Start Playback: `CutScene3.cs` | End Playback: `FrmLevel3.cs` | Audio File: `boss.wav` | Created With: Live Instruments
 
-# Mute/Unmute -
+# Mute/Unmute
 
 The game's mute function and has a global music control called `GlobalMuteState()`. It tracks each of the files audio output and checks if the mute/unmute state matches the previous files mute/unmute state. The mute/unmute button can be accessed and changed by both the start menu as well as any of the levels pause function.
