@@ -34,7 +34,7 @@ This image is the final boss named `enemy_hersheys.png`.
 <image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/enemy_hersheys.png' width="200">
 
 
-***
+## Dead Enemies
 
 After an enemy is engaged in battle, their image is set to `enemy_dead.png`.
 
