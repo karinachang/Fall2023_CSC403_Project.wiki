@@ -14,7 +14,7 @@ There are seven variations of the image `enemy_reeses.fw.png`. Their naming sche
 <image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/enemy_reeses5.png' width="200">
 <image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/enemy_reeses6.png' width="200">
 
-## Kitkat
+## KitKat
 There are ten variations of the image `enemy_kitkat.fw.png`. Their naming scheme is `enemy_kitkat#.png` where the `#` is replaced with their respective number. These enemies are in various Halloween costumes to fit the game's general theme.
 
 <image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/enemy_kitkat.fw.png' width="200">
@@ -57,3 +57,14 @@ On level two, the closed door is `wall.jpg`. In this case, the image is used as 
 
 <image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/wall.jpg'>
 <image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/wall destroyed.png'>
+
+# Backgrounds
+There are unique background images for level one and two.
+
+The background image of level one, `reesesroost.png`, mimics an old wooden hallway, similar to a haunted house.
+
+<image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/reesesroost.png'>
+
+The background image of level two, `kitcatcove.png`, is a watery cove where KitKats live. This image was inspired by the Moon Pool from the show H2O: Just Add Water.
+
+<image src='https://github.com/karinachang/Fall2023_CSC403_Project/blob/main/Project/Fall2020_CSC403_Project/data/kitcatcove.png'>
