@@ -1,46 +1,12 @@
 # Overview
-Players and enemies deal random damage when attacking. Two functions playerHitAmount and enemyHitAmount were created to determine how much damage the opponent will take.
+Players and enemies deal random damage when attacking. Two functions playerHitAmount and enemyHitAmount were created to determine how much damage the opponent will take. Depending on the enemy class, enemyHitAmount will have a lower probability of hitting their lowest amount.
 
-# Purpose
-playerHitAmount will return an integer value of -2, -3, or -4.
-enemyHitAmount will return an integer value of -3, -4, or -5.
+# PlayerHitAmount
+The a random integer from 0 to 2 is chosen to determine if the function will return -3, -4, or -5. When the player hits, this number is multiplied by 2 due to their strength multiplier, making the true range of the player's attack is -6, -8, and -10.
 
-# C# Code
-The following code is for the player's hit amount.
-```        
-private int playerHitAmount()
-        {
-            Random rand = new Random();
-            uint hit = (uint)rand.Next(0,3);
-
-            if(hit == 0)
-            {
-                return -3;
-            }
-            if(hit == 1)
-            {
-                return -4;
-            }
-            if(hit == 2)
-            {
-                return -5;
-            }
-            else
-            {
-                return 0;
-            }
-        }
-```
-
-# When to use
-The playerHitAmount function is called when the user attacks an enemy. If the enemy's health is greater than 0 after the player's attack, then enemyHitAmount is called for their attack.
-
-Player damage:
-`player.OnAttack(playerHitAmount())`
-
-Enemy damage:
-`enemy.OnAttack(enemyHitAmount())`
-
-# Future Improvements
-1. Certain enemies deal higher or lower amounts of damage depending on their class/level.
-1. Player deals higher damage when holding a weapon.
+# EnemyHitAmount
+Depending on the level a player is in, enemies will have different values they can hit. 
+## Level 1
+When a player loses a rock, paper, scissors match against Reeses enemy, a random integer from 0 to 3 determines if the function will return -3, -4, -5, or -6.
+## Level 2
+Once a player loses a rock, paper, scissors match against KitKat enemy, a random integer from 0 to 3 is chosen. The function can return -4, -5, or -6 hit values, with -5 being more common.
