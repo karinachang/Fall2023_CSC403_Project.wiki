@@ -1,6 +1,6 @@
 # Playback
 
-The game features four songs, one for the menu and each level. All song files are `.wav` files stored in `Resources.resx` as well as in the `data` folder. Audio is played using the `SoundPlayer` Class from the imported `System.Media` Namespace. Files are loaded into the `SoundPlayer` object by calling `Properties.Resources.filename`. The `PlayLooping()` method is utilized to begin song playback. Songs are ended by playing another song.
+The game features four songs, one for the menu and each level. All song files are `.wav` files stored in `Resources.resx` as well as in the `data` folder. Audio is played using the `SoundPlayer` Class from the imported `System.Media` Namespace. Files are loaded into the `SoundPlayer` object by calling `Properties.Resources.filename`. The `PlayLooping()` method is utilized to begin song playback. Songs are ended by playing another song. The game also has mute function and has a global music control called `GlobalMuteState()`. It tracks each of the files audio output and checks if the mute/unmute state matches the previous files mute/unmute state. The mute/unmute button can be accessed and changed by both the start menu as well as any of the levels pause function.
 
 # Menu
 
