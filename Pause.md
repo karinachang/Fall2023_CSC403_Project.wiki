@@ -65,7 +65,7 @@ Here, the BlurBackground() method handles applying the blur to the game's backgr
 
 # Button Styling
 
-During a pause, "Exit" and "Restart" buttons appear on the screen with specific styles.
+During a pause, "Exit", "Restart", and "mute" buttons appear on the screen with specific styles.
 
 ## C# Code:
 
