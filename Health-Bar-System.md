@@ -35,9 +35,9 @@ The game incorporates a dynamic health bar to visually represent the player's he
 
 ## Design Considerations
 
-    ### Visibility: The health bar's placement and color scheme are chosen for optimal visibility against various game backgrounds.
-###     Flexibility: The system is designed to accommodate changes in the player's maximum health, allowing for scalability in game design.
-###     User Experience: The addition of a health bar provides a user-friendly way to keep track of health status, enhancing the overall gameplay experience.
+     Visibility: The health bar's placement and color scheme are chosen for optimal visibility against various game backgrounds.
+     Flexibility: The system is designed to accommodate changes in the player's maximum health, allowing for scalability in game design.
+     User Experience: The addition of a health bar provides a user-friendly way to keep track of health status, enhancing the overall gameplay experience.
 
 ## Dependencies
 
