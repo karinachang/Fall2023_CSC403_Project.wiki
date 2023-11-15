@@ -39,7 +39,7 @@ This is a cut scene for Level 3 - Hershey's Hideaway. This title is displayed as
 
 # FrmLevel3.cs
 
-This is Level 3 - Hershey's Hideaway. The level and entire game is complete by killing the boss - King Hershey. When colliding to fight the boss, the player is first redirected to a dialogue cutscene before finally fighting the boss. This cutscene is `CutSceneBoss.cs`.
+This is Level 3 - Hershey's Hideaway. The level and entire game is complete by killing the boss - King Hershey. When first appearing on the screen, King Hershey is not visible. After colliding with an image of a dead enemy, the boss will become visible and can be fought. When colliding to fight the boss, the player is first redirected to a dialogue cutscene before finally fighting the boss. This cutscene is `CutSceneBoss.cs`.
 
 # CutSceneBoss.cs
 
